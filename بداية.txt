@@ -1,0 +1,4 @@
+CREATE DATABASE project_db;
+GO
+USE project_db;
+GO
